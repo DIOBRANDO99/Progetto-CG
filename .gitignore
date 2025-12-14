@@ -1,0 +1,64 @@
+# Compiled object files
+*.o
+*.obj
+*.ko
+
+# Compiled shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+client/bin/
+client/obj/
+engine/bin/
+engine/obj/
+
+x64
+client/x64/
+engine/x64/
+
+
+# IDE/Editor files
+*.layout
+*.workspace.layout
+*.user
+*.depend
+
+# Visual Studio files
+.vs/
+
+# Vscode
+.vscode
+
+# Dependency files
+*.d
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Logs
+*.log
+client_log_*.txt
+
+# Temporary files
+*.tmp
+*.temp
